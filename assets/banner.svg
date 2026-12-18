@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="NEOWORLD — AI Automation · Claude Skills · AI Agents">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#141B3A"/>
+      <stop offset="1" stop-color="#2A1450"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7DD3FC"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#F0ABFC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.3" r="0.5">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow)"/>
+
+  <!-- Red de nodos (agentes conectados) -->
+  <g stroke="#7DD3FC" stroke-opacity="0.35" stroke-width="1.5">
+    <line x1="900" y1="90" x2="1010" y2="150"/>
+    <line x1="1010" y1="150" x2="960" y2="240"/>
+    <line x1="1010" y1="150" x2="1110" y2="110"/>
+    <line x1="900" y1="90" x2="960" y2="240"/>
+    <line x1="1110" y1="110" x2="1100" y2="230"/>
+    <line x1="960" y1="240" x2="1100" y2="230"/>
+  </g>
+  <g fill="#0B1020" stroke-width="2.5">
+    <circle cx="900" cy="90" r="9" stroke="#7DD3FC"/>
+    <circle cx="1010" cy="150" r="14" stroke="#A78BFA"/>
+    <circle cx="960" cy="240" r="9" stroke="#F0ABFC"/>
+    <circle cx="1110" cy="110" r="8" stroke="#7DD3FC"/>
+    <circle cx="1100" cy="230" r="10" stroke="#A78BFA"/>
+  </g>
+  <circle cx="1010" cy="150" r="5" fill="#A78BFA"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="70" y="150" font-size="76" font-weight="800" letter-spacing="4" fill="url(#title)">NEOWORLD</text>
+    <text x="72" y="200" font-size="26" font-weight="600" fill="#E2E8F0">AI Automation Specialist · AI Builder</text>
+    <text x="72" y="244" font-size="19" fill="#94A3B8">Claude Skills  ·  AI Agents  ·  MCP  ·  No-code automation</text>
+  </g>
+</svg>
